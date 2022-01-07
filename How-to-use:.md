@@ -11,3 +11,6 @@ The only thing you need to do yourself is add the predicates where you want them
 Happy Json making!
 
 If you have any suggestions you can shoot me a message!
+
+!!!!Make sure you have python installed or this wont work!!!!
+https://www.python.org/downloads/
